@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ilya Golubev -- AI Agent Systems Engineer</title>
-<meta name="description" content="AI Agent Systems Engineer, AI Automation Architect. Plugin marketplaces, MCP servers, AI code review pipelines, agentic workflows. 20+ years in software engineering.">
+<title>Ilya Golubev -- Forward Deployed AI Engineer &amp; AI-Native CTO</title>
+<meta name="description" content="Forward Deployed AI Engineer &amp; AI-Native CTO. Production multi-agent systems, autonomous multi-model code review, localization pipelines, and core architecture rebuilds tied to P&amp;L. Remote · Worldwide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -56,17 +56,17 @@ header{min-height:100vh;display:flex;align-items:center;padding:4rem 0}
 }
 .hero-hook{
   font-size:1.05rem;color:var(--text);font-weight:400;
-  margin-bottom:2.5rem;max-width:700px;line-height:1.7;
+  margin-bottom:2.5rem;max-width:740px;line-height:1.7;
   opacity:0;animation:fadeUp .8s .7s forwards
 }
 .hero-hook em{
   color:var(--accent);font-style:normal;font-weight:500
 }
 .hero-stats{
-  display:flex;gap:3rem;flex-wrap:wrap;margin-bottom:3rem;
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem 2rem;margin-bottom:3rem;
   opacity:0;animation:fadeUp .8s .8s forwards
 }
-.stat-num{font-size:2.2rem;font-weight:700;font-family:var(--mono);color:var(--accent)}
+.stat-num{font-size:clamp(1.5rem,2.4vw,2rem);font-weight:700;font-family:var(--mono);color:var(--accent);white-space:nowrap}
 .stat-label{font-size:.8rem;color:var(--dim);text-transform:uppercase;letter-spacing:.1em}
 .hero-links{
   display:flex;gap:1rem;flex-wrap:wrap;
@@ -137,6 +137,11 @@ section{padding:6rem 0}
   border:1px solid rgba(0,212,170,.2)
 }
 .project p{color:var(--dim);font-size:.9rem;margin-bottom:1rem;line-height:1.7}
+.project a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(0,212,170,.35);transition:border-color .2s}
+.project a:hover{border-color:var(--accent)}
+.repo-list{list-style:none;margin:.4rem 0 1.2rem;display:grid;gap:.55rem}
+.repo-list li{font-size:.9rem;color:var(--dim);line-height:1.6}
+.repo-list strong{font-family:var(--mono);font-size:.85rem}
 .project-stack{display:flex;flex-wrap:wrap;gap:.4rem}
 .project-stack span{
   font-family:var(--mono);font-size:.7rem;
@@ -209,8 +214,11 @@ footer{
 .reveal{opacity:0;transform:translateY(30px);transition:all .8s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
 
+@media(max-width:760px){
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+}
 @media(max-width:640px){
-  .hero-stats{gap:2rem}
+  .hero-stats{grid-template-columns:1fr;gap:1.25rem}
   .tech-grid,.achievements{grid-template-columns:1fr}
   section{padding:4rem 0}
   .project{padding:1.5rem}
@@ -224,20 +232,21 @@ footer{
 <header>
 <div class="container">
   <div class="hero">
-    <div class="hero-label">// available for hire -- remote</div>
+    <div class="hero-label">// forward deployed ai engineering &amp; ai-native cto</div>
     <h1 class="hero-name">Ilya <span>Golubev</span></h1>
-    <p class="hero-title">AI Agent Systems Engineer &middot; AI Automation Architect</p>
-    <p class="hero-hook">When my 25-person team downsized to 1, I didn't stop shipping. I built <em>plugin marketplaces</em>, <em>AI code review pipelines</em>, and <em>MCP servers</em> -- delivering what used to take a team, now powered by agentic workflows. 20 years of full-stack engineering, now focused on making AI agents do real work.</p>
+    <p class="hero-title">Forward Deployed AI Engineer &middot; AI-Native CTO &middot; Remote &middot; Worldwide</p>
+    <p class="hero-hook">20+ years in software engineering, 16 years as CTO. I embed directly with product teams to ship <em>autonomous multi-model pipelines</em>, <em>server-side agent fleets</em>, and <em>core rebuilds</em> -- enabling compact teams (3&ndash;6 engineers) to deliver directly against revenue and <em>P&amp;L</em>.</p>
     <div class="hero-stats">
-      <div><div class="stat-num">20+</div><div class="stat-label">Plugins &amp; MCP Servers</div></div>
-      <div><div class="stat-num">~270</div><div class="stat-label">Tasks/mo closed by autonomous agents</div></div>
-      <div><div class="stat-num">600+</div><div class="stat-label">PRs/mo merged across production products</div></div>
-      <div><div class="stat-num">20+</div><div class="stat-label">Years in Engineering</div></div>
+      <div><div class="stat-num">1,800+</div><div class="stat-label">Review Runs Across 21 Repos</div></div>
+      <div><div class="stat-num">7.5% &rarr; 1.1%</div><div class="stat-label">Localization Errors (16 Langs)</div></div>
+      <div><div class="stat-num">3&ndash;6</div><div class="stat-label">Core Engineers + Agent Fleet</div></div>
+      <div><div class="stat-num">20+ yrs</div><div class="stat-label">Engineering (16 as CTO)</div></div>
     </div>
     <div class="hero-links">
+      <a href="https://t.me/oxigen717">Telegram</a>
       <a href="https://github.com/OXI-717">GitHub</a>
       <a href="https://linkedin.com/in/oxigen717">LinkedIn</a>
-      <a href="mailto:golubev.ilya@gmail.com">Email</a>
+      <a href="https://igolubev84.ru/en/">igolubev84.ru</a>
       <a href="#projects">Projects</a>
     </div>
   </div>
@@ -250,75 +259,82 @@ footer{
   <div class="section-label">// 01 capabilities</div>
   <h2 class="section-title reveal">Tech Stack</h2>
   <div class="tech-grid">
-    <div class="tech-card reveal"><h3>AI Agent Engineering</h3><p>Claude Code, Codex CLI, MCP Servers, Plugin Marketplaces, Agentic Workflows, Multi-Agent Pipelines, Prompt Engineering</p></div>
-    <div class="tech-card reveal"><h3>AI &amp; LLM</h3><p>Claude API, OpenAI, Gemini, RAG Pipelines, LangChain, pgvector, FAISS, n8n Automation, AI Code Review</p></div>
-    <div class="tech-card reveal"><h3>Frontend</h3><p>TypeScript, React 19, Next.js, React Native, Expo, Vue.js, Tailwind CSS, tRPC</p></div>
-    <div class="tech-card reveal"><h3>Backend</h3><p>Node.js, Hono, Go, Python, FastAPI, gRPC, WebSocket, Microservices</p></div>
+    <div class="tech-card reveal"><h3>AI Agent Engineering</h3><p>Claude Code, Codex CLI, Multi-Model Pipelines, Server-Side Agent Fleets, MCP Servers, Provider Pooling, Worktree Isolation</p></div>
+    <div class="tech-card reveal"><h3>AI &amp; Quality Gates</h3><p>Claude API, OpenAI, Gemini, Autonomous Code Review, Automated Localization Testing, RAG Pipelines, pgvector, E2E Verification</p></div>
+    <div class="tech-card reveal"><h3>Backend</h3><p>Node.js, Hono, Go, Python, FastAPI, tRPC, gRPC, WebSocket, Microservices</p></div>
+    <div class="tech-card reveal"><h3>Frontend</h3><p>TypeScript, React 19, Next.js, React Native, Expo, Vue.js, Tailwind CSS</p></div>
     <div class="tech-card reveal"><h3>Databases</h3><p>PostgreSQL, Redis, Elasticsearch, Weaviate, Oracle, ClickHouse, Supabase</p></div>
-    <div class="tech-card reveal"><h3>DevOps</h3><p>Docker, Kubernetes, Helm, Terraform, CloudFormation, AWS, Yandex Cloud, GitHub Actions</p></div>
-    <div class="tech-card reveal"><h3>Monitoring</h3><p>Prometheus, Grafana, Loki, Alertmanager, Istio, Kiali, CloudWatch, ELK</p></div>
-    <div class="tech-card reveal"><h3>Security</h3><p>PCI DSS v3.2.1, AWS WAF, IAM, KMS, network segmentation, CloudTrail audit</p></div>
+    <div class="tech-card reveal"><h3>Infrastructure</h3><p>Docker, Kubernetes, Helm, Terraform, AWS, GitHub Actions, Linux, Xray Relay IaC</p></div>
+    <div class="tech-card reveal"><h3>Observability</h3><p>Prometheus, Grafana, Loki, Alertmanager, Istio, CloudWatch, ActivityWatch Telemetry</p></div>
+    <div class="tech-card reveal"><h3>Security &amp; Governance</h3><p>PCI DSS v3.2.1, AWS WAF, IAM, KMS, Network Segmentation, Audit Trails, P&amp;L Engineering</p></div>
   </div>
 </div>
 </section>
 
 <section id="projects">
 <div class="container">
-  <div class="section-label">// 02 recent work</div>
+  <div class="section-label">// 02 production cases &amp; open source</div>
   <h2 class="section-title reveal">Projects</h2>
 
   <div class="project reveal">
     <div class="project-header">
-      <h3>Plugin Marketplace &amp; Agentic Tooling</h3>
-      <span class="project-tag">2026 -- Present</span>
+      <h3>Autonomous Multi-Model Code Review at Scale</h3>
+      <span class="project-tag">2026 -- Production</span>
     </div>
-    <p>Built a full plugin marketplace for Claude Code: 20+ plugins with auto-discovery, skills, hooks, commands, and MCP integrations. Multi-agent task runner dispatches parallel work across isolated git worktrees. AI code review pipeline with cyclic fix loops runs autonomously -- review, fix, build, re-review until clean. Agent memory promotes incident lessons into canon rules, and multi-host federation keeps workers moving across machines.</p>
+    <p>Deployed an autonomous server-side multi-model code review system (Claude + Codex) across 21 product repositories with 1,800+ completed runs inside an international product company serving 60M+ users. Removed senior-engineer review bottlenecks while enforcing consistent architecture and security gates before merge.</p>
     <div class="project-stack">
-      <span>Claude Code</span><span>MCP</span><span>Plugin SDK</span><span>TypeScript</span><span>Multi-Agent</span><span>Git Worktrees</span><span>GitHub Actions</span>
+      <span>Claude Code</span><span>Codex CLI</span><span>Multi-Model Review</span><span>21 Repos</span><span>1,800+ Runs</span><span>60M+ Users</span>
     </div>
   </div>
 
   <div class="project reveal">
     <div class="project-header">
-      <h3>MCP Servers -- Early Ecosystem</h3>
-      <span class="project-tag">2026 -- Present</span>
+      <h3>Autonomous Localization Pipeline (16 Languages)</h3>
+      <span class="project-tag">2026 -- Production</span>
     </div>
-    <p>Among the first Model Context Protocol servers in the ecosystem: Oracle Database integration, Yandex Search + YandexGPT, Russian legal system connector. Production MCP servers enabling LLMs to query enterprise databases, search engines, and domain-specific knowledge bases.</p>
+    <p>Engineered an autonomous localization pipeline across 16 languages covered by 475 automated verification tests. Reduced production localization error rate from 7.5% (human translation baseline) to 1.1% while removing manual release delays.</p>
     <div class="project-stack">
-      <span>Python</span><span>FastAPI</span><span>MCP</span><span>Claude API</span><span>OpenAI</span><span>Docker</span><span>Oracle</span>
+      <span>Multi-Agent QA</span><span>16 Languages</span><span>475 Automated Tests</span><span>7.5% &rarr; 1.1% Errors</span><span>CI/CD</span>
     </div>
   </div>
 
   <div class="project reveal">
     <div class="project-header">
-      <h3>AI Pipelines for Financial Analysis</h3>
-      <span class="project-tag">2025 -- Present</span>
+      <h3>AI-Native Core Rebuild &amp; Agentic Parsing Factories</h3>
+      <span class="project-tag">2025 -- 2026</span>
     </div>
-    <p>10-stage AI pipeline reducing report generation from days to minutes at a system integrator. 6-stage RAG pipeline cutting response time by 80%. AI document classification for tax compliance. Multi-app platform with centralized auth server (337 tests, zero security incidents).</p>
+    <p>Led the rebuild of fintech and marketplace core systems alongside server-side agentic scraping and parsing factories. Operated with a compact core team of 3&ndash;6 engineers amplified by a server-side agent fleet, with architecture and shipping velocity directly tied to revenue and unit economics (P&amp;L).</p>
     <div class="project-stack">
-      <span>Next.js</span><span>Hono</span><span>FastAPI</span><span>pgvector</span><span>OpenRouter</span><span>Gemini</span><span>RAG</span><span>n8n</span><span>Terraform</span>
+      <span>AI-Native CTO</span><span>3&ndash;6 Engineers</span><span>Agent Fleet</span><span>Parsing Factories</span><span>Fintech &amp; Marketplace</span><span>P&amp;L</span>
     </div>
   </div>
 
   <div class="project reveal">
     <div class="project-header">
-      <h3>EdTech SaaS Platform</h3>
-      <span class="project-tag">2026 -- Present</span>
+      <h3>Open-Source Engineering Tooling (OXI-717)</h3>
+      <span class="project-tag">Open Source</span>
     </div>
-    <p>Solo-built from scratch using AI-assisted development: 11 microservices, web + mobile apps published on App Store, Google Play, RuStore. 2600+ exam questions, 19 courses, 52 lessons with audio generation. Pre-push CI pipeline with 10 checks, 275+ automated tests, zero broken deploys.</p>
+    <p>Original public repositories built and maintained for daily AI-native engineering, resilient agent networking, telemetry, and end-to-end testing:</p>
+    <ul class="repo-list">
+      <li><a href="https://github.com/OXI-717/ai-native-toolkit"><strong>ai-native-toolkit</strong></a> &mdash; Open-source AI-native engineering plugins for Claude Code and Codex (project context, code review, security audit, task clarification).</li>
+      <li><a href="https://github.com/OXI-717/bb-plugins"><strong>bb-plugins</strong></a> &mdash; Multi-account provider pooling and balanced routing plugins for BB.</li>
+      <li><a href="https://github.com/OXI-717/ai-agents-relay-kit"><strong>ai-agents-relay-kit</strong></a> &mdash; Resilient agent-operated network infrastructure as code (Xray registry, relay failover chains, subscriptions, macOS killswitch).</li>
+      <li><a href="https://github.com/OXI-717/aw-agent-time"><strong>aw-agent-time</strong></a> &mdash; Local ActivityWatch time tracking for human work, AI engagement, and autonomous agents.</li>
+      <li><a href="https://github.com/OXI-717/telegram-bot-tester"><strong>telegram-bot-tester</strong></a> &mdash; Universal bot-to-bot E2E testing harness for Telegram bots.</li>
+    </ul>
     <div class="project-stack">
-      <span>TypeScript</span><span>React 19</span><span>Next.js</span><span>React Native</span><span>Expo</span><span>Supabase</span><span>PostgreSQL</span><span>Docker</span>
+      <span>TypeScript</span><span>Python</span><span>Claude Code</span><span>Codex CLI</span><span>ActivityWatch</span><span>E2E Testing</span>
     </div>
   </div>
 
   <div class="project reveal">
     <div class="project-header">
-      <h3>Fintech &amp; Crypto Infrastructure</h3>
-      <span class="project-tag">2020 -- 2024</span>
+      <h3>Enterprise AI Pipelines &amp; Fintech Infrastructure</h3>
+      <span class="project-tag">2020 -- 2025</span>
     </div>
-    <p>PCI DSS v3.2.1 compliant AWS infrastructure at a fintech startup, 10+ payment gateway integrations, cryptocurrency trading platform with 4 Go microservices, real-time data aggregation from 150+ sources. Kubernetes cluster with 99.9% uptime, Istio service mesh, 22 Grafana dashboards.</p>
+    <p>10-stage AI document pipeline cutting report generation from days to minutes and 6-stage RAG workflows (80% faster prep). Earlier fintech infrastructure achieved PCI DSS v3.2.1 AOC compliance on AWS with 10+ payment gateway integrations, Go trading microservices, Kubernetes with Istio service mesh, and 99.9% uptime.</p>
     <div class="project-stack">
-      <span>Go</span><span>Python</span><span>AWS</span><span>Kubernetes</span><span>Helm</span><span>Prometheus</span><span>Grafana</span><span>Istio</span><span>Terraform</span><span>PCI DSS</span>
+      <span>Go</span><span>Python</span><span>RAG</span><span>AWS</span><span>Kubernetes</span><span>Terraform</span><span>Istio</span><span>PCI DSS</span>
     </div>
   </div>
 </div>
@@ -330,28 +346,28 @@ footer{
   <h2 class="section-title reveal">Key Achievements</h2>
   <div class="achievements">
     <div class="achievement reveal">
-      <div class="achievement-icon">&#9881;</div>
-      <div><p><strong>20+ Plugins &amp; MCP Servers</strong> -- built a plugin marketplace for Claude Code with auto-discovery, skills, hooks, multi-agent task runner, and production MCP servers (Oracle DB, Yandex Search, legal system)</p></div>
+      <div class="achievement-icon">&#9889;</div>
+      <div><p><strong>21 Repos &middot; 1,800+ Review Runs</strong> -- deployed autonomous server-side Claude + Codex code review in an international product company serving 60M+ users</p></div>
     </div>
     <div class="achievement reveal">
-      <div class="achievement-icon">&#9889;</div>
-      <div><p><strong>AI Code Review Pipeline</strong> -- autonomous review-fix-build-recheck loop using Claude Code and Codex CLI, integrated with GitHub Actions for zero-touch quality gates</p></div>
+      <div class="achievement-icon">&#127760;</div>
+      <div><p><strong>7.5% &rarr; 1.1% Localization Errors</strong> -- automated localization across 16 languages validated by 475 tests, outperforming the human baseline</p></div>
     </div>
     <div class="achievement reveal">
       <div class="achievement-icon">&#128200;</div>
-      <div><p><strong>10-Stage AI Pipeline</strong> -- report generation from days to minutes, 6-stage RAG pipeline with 80% faster response preparation, AI document classification in production</p></div>
+      <div><p><strong>Compact AI-Native Core (3&ndash;6 Engineers)</strong> -- rebuilt fintech/marketplace core systems and parsing factories with a server-side agent fleet tied directly to P&amp;L</p></div>
     </div>
     <div class="achievement reveal">
-      <div class="achievement-icon">&#128241;</div>
-      <div><p><strong>Solo: Team of 25 to 1</strong> -- after downsizing, shipped 11 microservices, 3 app stores, 275+ tests, and full CI/CD alone using agentic workflows and AI-assisted development</p></div>
+      <div class="achievement-icon">&#9881;</div>
+      <div><p><strong>5 Original Open-Source Tools</strong> -- published production tooling for Claude Code/Codex plugins, provider pooling, resilient agent networking, agent time tracking, and Telegram E2E tests</p></div>
     </div>
     <div class="achievement reveal">
       <div class="achievement-icon">&#9878;</div>
-      <div><p><strong>PCI DSS v3.2.1</strong> -- designed compliant AWS infrastructure at a fintech startup, successful AOC audit, 10+ payment gateways integrated</p></div>
+      <div><p><strong>PCI DSS v3.2.1 &amp; Enterprise RAG</strong> -- delivered compliant AWS fintech infrastructure (10+ gateways) alongside 10-stage AI document pipelines and 80% faster RAG workflows</p></div>
     </div>
     <div class="achievement reveal">
       <div class="achievement-icon">&#9733;</div>
-      <div><p><strong>99.9% Uptime</strong> -- Kubernetes cluster on cloud with Prometheus, Grafana, Istio service mesh, 22 monitoring dashboards</p></div>
+      <div><p><strong>16 Years as CTO &middot; 99.9% Uptime</strong> -- led teams up to 25 engineers and operated cloud Kubernetes clusters with Prometheus, Grafana, and Istio service mesh</p></div>
     </div>
   </div>
 </div>
@@ -362,12 +378,12 @@ footer{
   <div class="section-label">// 04 career path</div>
   <h2 class="section-title reveal">Experience</h2>
   <div class="timeline reveal">
-    <div class="tl-item"><div class="tl-period">2026 -- Present</div><div class="tl-role">AI Agent Systems Engineer &amp; Founder</div><div class="tl-company">Personal &middot; Open Source &amp; navolnu.ru</div><div class="tl-desc">Plugin marketplace for Claude Code (20+ plugins), MCP servers, multi-agent task runner, AI code review pipelines. Solo-built EdTech SaaS: 11 microservices, mobile apps in 3 stores.</div></div>
-    <div class="tl-item"><div class="tl-period">2025 -- Present</div><div class="tl-role">AI Automation Architect</div><div class="tl-company">System Integrator</div><div class="tl-desc">10-stage AI pipeline, 6-stage RAG, AI document classification for tax compliance, centralized auth server (337 tests)</div></div>
-    <div class="tl-item"><div class="tl-period">2020 -- 2024</div><div class="tl-role">Architect &amp; Lead Developer</div><div class="tl-company">Fintech Startup</div><div class="tl-desc">Crypto trading platform, PCI DSS infrastructure, Kubernetes, 150+ data sources, 22 Grafana dashboards</div></div>
-    <div class="tl-item"><div class="tl-period">2010 -- 2020</div><div class="tl-role">CTO &amp; Head of Development</div><div class="tl-company">International Product Company</div><div class="tl-desc">Led 25 engineers, CCTV and security product line, 4 registered IP certificates, C++/Qt/Embedded Linux</div></div>
-    <div class="tl-item"><div class="tl-period">2016 -- 2018</div><div class="tl-role">Senior Software Engineer</div><div class="tl-company">Banking Software Vendor</div><div class="tl-desc">Banking MIS module (Delphi, PL/SQL, Oracle)</div></div>
-    <div class="tl-item"><div class="tl-period">2004 -- 2006</div><div class="tl-role">Software Developer</div><div class="tl-company">Global Semiconductor Corporation</div><div class="tl-desc">IDE integration for IA-32, IA-64 platforms</div></div>
+    <div class="tl-item"><div class="tl-period">2025 -- Present</div><div class="tl-role">Forward Deployed AI Engineer &amp; AI-Native CTO</div><div class="tl-company">International Product Companies &middot; Remote &middot; Worldwide</div><div class="tl-desc">Autonomous multi-model code review across 21 repos (1,800+ runs, 60M+ users), 16-language localization pipeline (7.5% &rarr; 1.1% error rate, 475 tests), fintech/marketplace core rebuilds and parsing factories with 3&ndash;6 engineers + server-side agent fleets tied to P&amp;L, and open-source AI engineering tooling.</div></div>
+    <div class="tl-item"><div class="tl-period">2024 -- 2025</div><div class="tl-role">AI Automation Architect</div><div class="tl-company">Enterprise System Integrator</div><div class="tl-desc">10-stage AI document pipeline (days to minutes), 6-stage RAG pipeline (80% faster response preparation), AI document classification, centralized auth server (337 tests).</div></div>
+    <div class="tl-item"><div class="tl-period">2020 -- 2024</div><div class="tl-role">Architect &amp; Lead Developer</div><div class="tl-company">Fintech Platform</div><div class="tl-desc">PCI DSS v3.2.1 AWS infrastructure, 10+ payment gateways, real-time trading services in Go, 150+ data sources, Kubernetes + Istio at 99.9% uptime.</div></div>
+    <div class="tl-item"><div class="tl-period">2010 -- 2020</div><div class="tl-role">CTO &amp; Head of Development</div><div class="tl-company">International Product Company</div><div class="tl-desc">Led 25 engineers across security and video product lines, 4 registered IP certificates, C++/Qt/Embedded Linux.</div></div>
+    <div class="tl-item"><div class="tl-period">2016 -- 2018</div><div class="tl-role">Senior Software Engineer</div><div class="tl-company">Banking Software Vendor</div><div class="tl-desc">Banking MIS module (Delphi, PL/SQL, Oracle).</div></div>
+    <div class="tl-item"><div class="tl-period">2004 -- 2006</div><div class="tl-role">Software Developer</div><div class="tl-company">Global Semiconductor Corporation</div><div class="tl-desc">IDE integration for IA-32 and IA-64 platforms.</div></div>
   </div>
 </div>
 </section>
@@ -384,8 +400,6 @@ footer{
   <div class="certs reveal">
     <div class="cert"><span class="cert-name">AI Mindset -- AI-Native Organizations</span><span class="cert-year">2025-2026</span></div>
     <div class="cert"><span class="cert-name">ChatGPT Professional -- Terra AI University (40 topics)</span><span class="cert-year">2023-2024</span></div>
-    <div class="cert"><span class="cert-name">Yandex YaC/e -- Education Technology</span><span class="cert-year">2024</span></div>
-    <div class="cert"><span class="cert-name">GPT Week -- Yandex School of Data Analysis</span><span class="cert-year">2023</span></div>
     <div class="cert"><span class="cert-name">AWS Innovate</span><span class="cert-year">2021</span></div>
     <div class="cert"><span class="cert-name">Blockchain Basics -- Coursera</span><span class="cert-year">2023</span></div>
   </div>
@@ -397,17 +411,17 @@ footer{
   <div class="section-label">// 06 get in touch</div>
   <h2 class="section-title reveal">Contact</h2>
   <div class="contact-grid reveal">
-    <a class="contact-item" href="mailto:golubev.ilya@gmail.com"><div class="label">EMAIL</div><div class="value">golubev.ilya@gmail.com</div></a>
-    <a class="contact-item" href="https://linkedin.com/in/oxigen717"><div class="label">LINKEDIN</div><div class="value">linkedin.com/in/oxigen717</div></a>
-    <a class="contact-item" href="https://github.com/OXI-717"><div class="label">GITHUB</div><div class="value">github.com/OXI-717</div></a>
     <a class="contact-item" href="https://t.me/oxigen717"><div class="label">TELEGRAM</div><div class="value">@oxigen717</div></a>
+    <a class="contact-item" href="https://github.com/OXI-717"><div class="label">GITHUB</div><div class="value">github.com/OXI-717</div></a>
+    <a class="contact-item" href="https://linkedin.com/in/oxigen717"><div class="label">LINKEDIN</div><div class="value">linkedin.com/in/oxigen717</div></a>
+    <a class="contact-item" href="mailto:golubev.ilya@gmail.com"><div class="label">EMAIL</div><div class="value">golubev.ilya@gmail.com</div></a>
   </div>
 </div>
 </section>
 
 <footer>
 <div class="container">
-  <p>Ilya Golubev &middot; Nizhny Novgorod, Russia &middot; Available for remote work</p>
+  <p>Ilya Golubev &middot; Forward Deployed AI Engineer &amp; AI-Native CTO &middot; Remote &middot; Worldwide</p>
 </div>
 </footer>
 
@@ -416,7 +430,7 @@ footer{
 const c=document.getElementById('matrix-bg'),ctx=c.getContext('2d');
 function resize(){c.width=innerWidth;c.height=innerHeight}
 resize();addEventListener('resize',resize);
-const keywords='Claude MCP Agent Plugin RAG Pipeline LLM Codex TypeScript React Next.js Go Python Docker K8s Terraform AWS PostgreSQL FastAPI Hono n8n Workflow'.split(' ');
+const keywords='Claude Codex MCP Agent Fleet Pipeline RAG TypeScript Go Python Docker K8s Terraform AWS PostgreSQL FastAPI Hono'.split(' ');
 const cols=Math.floor(c.width/20),drops=Array(cols).fill(1);
 function draw(){
   ctx.fillStyle='rgba(10,10,15,.05)';ctx.fillRect(0,0,c.width,c.height);
